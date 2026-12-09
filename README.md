@@ -1,4 +1,4 @@
-# Privacy Policy — VEXO Player: IPTV and Video player (`com.pureplayer.video`) | سياسة الخصوصية
+# Privacy Policy — V Player: IPTV and Video player (`com.pureplayer.video`) | سياسة الخصوصية
 **Last Updated / آخر تحديث:** November 18, 2026  
 **Developer / المطور:** Ahmed M Moumen  
 **Contact Email / البريد الإلكتروني للتواصل:** [AHMEDAHMED5547@GMAIL.COM](mailto:ahmedahmed5547@gmail.com)
@@ -6,9 +6,9 @@
 ---
 
 ## 1. Overview | نظرة عامة
-**VEXO Player — IPTV and Video player** (`com.pureplayer.video`) is a local media and playlist player for Android. We respect your privacy and operate on a strict **100% local-first privacy model**. We do not collect, store on external servers, sell, or share any personal or sensitive user data.
+**V Player — IPTV and Video player** (`com.pureplayer.video`) is a local media and playlist player for Android. We respect your privacy and operate on a strict **100% local-first privacy model**. We do not collect, store on external servers, sell, or share any personal or sensitive user data.
 
-تطبيق **VEXO Player — IPTV and Video player** (`com.pureplayer.video`) هو مشغل وسائط وقوائم تشغيل محلي لنظام أندرويد. نحن نحترم خصوصيتك ونعمل وفق نموذج خصوصية محلي صارم بنسبة **100% داخل الجهاز فقط**. نحن لا نجمع أو نخزن على خوادم خارجية أو نبيع أو نشارك أي بيانات شخصية أو حساسة للمستخدمين.
+تطبيق **V Player — IPTV and Video player** (`com.pureplayer.video`) هو مشغل وسائط وقوائم تشغيل محلي لنظام أندرويد. نحن نحترم خصوصيتك ونعمل وفق نموذج خصوصية محلي صارم بنسبة **100% داخل الجهاز فقط**. نحن لا نجمع أو نخزن على خوادم خارجية أو نبيع أو نشارك أي بيانات شخصية أو حساسة للمستخدمين.
 
 ## 2. Permissions Used & Purpose | الأذونات المستخدمة والغرض منها
 - **`READ_MEDIA_VIDEO` / `READ_MEDIA_VISUAL_USER_SELECTED` / `READ_EXTERNAL_STORAGE` (maxSdkVersion 32):** Required as core functionality to index, organize, and play video files and folders stored locally on the user's device. Media file lists never leave the device. (مطلوبة كوظيفة أساسية لفهرسة وتنظيم وتشغيل ملفات ومجلدات الفيديو المخزنة محلياً على جهاز المستخدم، ولا تغادر قوائم الملفات الجهاز أبداً).
@@ -21,7 +21,7 @@
 - **Cloud Backup Exclusion (استثناء النسخ الاحتياطي السحابي):** All sensitive databases, caches, and preferences are explicitly excluded from Google Cloud Auto-Backup and device-to-device transfer in `backup_rules.xml` and `data_extraction_rules.xml`. (جميع قواعد البيانات والتفضيلات الحساسة مستثناة صراحةً من النسخ الاحتياطي السحابي التلقائي لجوجل ومن النقل بين الأجهزة).
 
 ## 4. Content Disclaimer | إخلاء مسؤولية المحتوى
-VEXO Player (IPTV and Video player) does not provide, host, bundle, or distribute any media content or playlists. Users are solely responsible for the local videos or playlists they choose to play.
+V Player (IPTV and Video player) does not provide, host, bundle, or distribute any media content or playlists. Users are solely responsible for the local videos or playlists they choose to play.
 
 لا يوفر تطبيق VEXO Player (IPTV and Video player) ولا يستضيف أو يدمج أو يوزع أي محتوى وسائط أو قنوات أو قوائم تشغيل. المستخدم وحده هو المسؤول عن ملفات الفيديو المحلية أو قوائم التشغيل التي يختار تشغيلها.
 
