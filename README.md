@@ -23,7 +23,7 @@
 ## 4. Content Disclaimer | إخلاء مسؤولية المحتوى
 V Player (IPTV and Video player) does not provide, host, bundle, or distribute any media content or playlists. Users are solely responsible for the local videos or playlists they choose to play.
 
-لا يوفر تطبيق VEXO Player (IPTV and Video player) ولا يستضيف أو يدمج أو يوزع أي محتوى وسائط أو قنوات أو قوائم تشغيل. المستخدم وحده هو المسؤول عن ملفات الفيديو المحلية أو قوائم التشغيل التي يختار تشغيلها.
+لا يوفر تطبيق V Player (IPTV and Video player) ولا يستضيف أو يدمج أو يوزع أي محتوى وسائط أو قنوات أو قوائم تشغيل. المستخدم وحده هو المسؤول عن ملفات الفيديو المحلية أو قوائم التشغيل التي يختار تشغيلها.
 
 ## 5. Contact Us | تواصل معنا
 If you have any questions or inquiries regarding this Privacy Policy or data protection practices, please contact the developer directly at:  
